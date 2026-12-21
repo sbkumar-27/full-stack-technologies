@@ -1,6 +1,7 @@
 let students = [
     { id: 1, name: "Asha", subject: "Computer Science", mark: 92 },
     { id: 2, name: "Ravi", subject: "Mathematics", mark: 84 }
+    { id:3, name: "Goat Gokul", subject:"Full Stack Technologies", mark: 200}
   ];
   
   function getGrade(mark) {
@@ -100,7 +101,8 @@ let students = [
   function resetData() {
     students = [
       { id: 1, name: "Asha", subject: "Computer Science", mark: 92 },
-      { id: 2, name: "Ravi", subject: "Mathematics", mark: 84 }
+      { id: 2, name: "Ravi", subject: "Mathematics", mark: 84 },
+        { id:3, name: "Goat Gokul", subject:"Full Stack Technologies", mark: 200}
     ];
     document.getElementById("search").value = "";
     document.getElementById("msg").innerText = "";
